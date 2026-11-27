@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AVAZOV DURBEK - Frontend Developer Personal Portfolio">
+    <title>AVAZOV DURBEK | Frontend Developer Portfolio</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <!-- ================= PRELOADER ================= -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-ring"></div>
+            <span class="loader-text">&lt;DEV/&gt;</span>
+        </div>
+    </div>
+
+    <!-- Ambient Background Glows -->
+    <div class="bg-ambient-grid"></div>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- ================= NAVBAR (HEADER) ================= -->
+    <header id="header" class="fixed-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <!-- Logo (Keyinchalik o'z nomingizga o'zgartiring) -->
+                <a class="navbar-brand" href="#home">
+                    <span class="brand-bracket">&lt;</span>[LOGO]<span class="brand-bracket">/&gt;</span>
+                </a>
+
+                <!-- Mobile Hamburger Button -->
+                <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="toggler-line"></span>
+                    <span class="toggler-line"></span>
+                    <span class="toggler-line"></span>
+                </button>
+
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About Me</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">My Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experience">Experience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+
+                    <!-- Right CTA Button -->
+                    <div class="nav-cta">
+                        <a href="#contact" class="btn btn-premium-sm">
+                            <span>Let's Talk</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================= 1. HERO SECTION ================= -->
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <!-- Left Text Content -->
+                <div class="col-lg-7 hero-content reveal-left">
+                    <div class="status-badge mb-4">
+                        <span class="status-dot"></span>
+                        <span>Available for Freelance &amp; Projects</span>
+                    </div>
+
+                    <p class="hero-greeting mb-2">Salom, mening ismim</p>
+                    <h1 class="hero-title mb-3">AVAZOV DURBEK</h1>
+
+                    <h2 class="hero-subtitle mb-4">
+                        Men <span class="typing-text">[Frontend Developer]</span><span class="cursor">|</span>
+                    </h2>
+
+                    <p class="hero-tagline mb-3">
+                        "[O‘ZIM HAQIMDA QISQACHA SHIOR — Masalan: G‘oyalarni zamonaviy va tezkor raqamli tajribaga aylantiraman]"
+                    </p>
+
+                    <p class="hero-description mb-5">
+                        [QISQACHA TANISHTIRUV MATNI — Bu yerga o'zingiz haqingizda 2-3 qatorli qisqa va ta'sirli tanishtiruv matnini yozing. Masalan: Zamonaviy veb-texnologiyalar yordamida minimalistik, kreativ va barcha qurilmalarga moslashuvchan veb-saytlar yarataman.]
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="hero-buttons d-flex flex-wrap gap-3">
+                        <a href="#projects" class="btn btn-primary-glow">
+                            <span>View My Projects</span>
+                            <i class="fa-solid fa-layer-group ms-2"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline-glass">
+                            <span>Contact Me</span>
+                            <i class="fa-regular fa-paper-plane ms-2"></i>
+                        </a>
+                    </div>
+
+                    <!-- Quick Social Links -->
+                    <div class="hero-socials mt-5 d-flex align-items-center gap-4">
+                        <span class="social-label">Follow me:</span>
+                        <div class="social-icons d-flex gap-3">
+                            <a href="https://github.com/mukhammad2oo" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://t.me/javohir_lvl" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="https://instagram.com/705_pro" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Profile Image Container -->
+                <div class="col-lg-5 reveal-right">
+                    <div class="hero-image-wrapper mx-auto">
+                        <div class="animated-border-box">
+                            <div class="image-inner-card">
+                                <!-- ========================================================= -->
+                                <!-- [PROFILE IMAGE] - O'zingizning rasmingizni joylashtiring -->
+                                <!-- Rasmni images/profile/ papkasiga tashlang va src="..." ni o'zgartiring -->
+                                <!-- ========================================================= -->
+                                <img src="" alt="[ISM FAMILIYA] - Profile Photo" class="profile-img d-none" id="heroProfileImg">
+
+                                <!-- Rasm qo'yilmaguncha ko'rinib turadigan maxsus Placeholder -->
+                                <div class="image-placeholder-slot" id="heroPlaceholder">
+                                    <div class="placeholder-icon">
+                                        <i class="fa-regular fa-user"></i>
+                                    </div>
+                                    <span class="placeholder-tag">[PROFILE IMAGE]</span>
+                                    <p class="placeholder-note">[BU YERGA O‘ZIMNING RASMIMNI JOYLASHTIRAMAN]</p>
+                                    <small class="text-muted-custom">images/profile/profile.jpg</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Glass Badges -->
+                        <div class="floating-badge badge-top">
+                            <i class="fa-solid fa-code"></i>
+                            <div>
+                                <strong>Clean Code</strong>
+                                <span>Modern UI/UX</span>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-bottom">
+                            <i class="fa-solid fa-bolt"></i>
+                            <div>
+                                <strong>100% Responsive</strong>
+                                <span>All Devices</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 2. ABOUT ME SECTION ================= -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Introduction</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line mx-auto"></div>
+            </div>
+
+            <div class="row align-items-center gy-5 mt-3">
+                <!-- About Left Image -->
+                <div class="col-lg-5 reveal-left">
+                    <div class="about-image-frame tilt-card">
+                        <!-- ========================================================= -->
+                        <!-- [ABOUT IMAGE] - Qo'shimcha shaxsiy rasmingizni joylashtiring -->
+                        <!-- Rasmni images/about/ papkasiga tashlang va src="..." ni o'zgartiring -->
+                        <!-- ========================================================= -->
+                        <img src="" alt="[ISM FAMILIYA] - About Photo" class="about-img d-none" id="aboutProfileImg">
+
+                        <!-- Rasm qo'yilmaguncha ko'rinib turadigan maxsus Placeholder -->
+                        <div class="image-placeholder-slot about-placeholder">
+                            <div class="placeholder-icon">
+                                <i class="fa-regular fa-image"></i>
+                            </div>
+                            <span class="placeholder-tag">[ABOUT IMAGE]</span>
+                            <p class="placeholder-note">[BU YERGA QO‘SHIMCHA SHAXSIY RASM JOYLASHTIRAMAN]</p>
+                            <small class="text-muted-custom">images/about/about.jpg</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Right Details -->
+                <div class="col-lg-7 reveal-right">
+                    <div class="glass-panel p-4 p-md-5">
+                        <h3 class="about-heading mb-3">Men haqimda batafsil</h3>
+
+                        <!-- Katta matn maydoni (Qo'lda to'ldirish uchun) -->
+                        <div class="about-bio-box mb-4">
+                            <p class="about-text">
+                                [O‘ZIM HAQIMDA BATAFSIL MATN — Bu yerga dasturlashga qanday kirib kelganingiz, maqsadlaringiz, qaysi yo‘nalishlarda ishlashingiz va kelajakdagi rejalaringiz haqida batafsil yozishingiz mumkin. Ushbu matn maydoni istalgancha uzun matn yozish uchun moslashtirilgan.]
+                            </p>
+                            <p class="about-text mb-0">
+                                [QO‘SHIMCHA MA’LUMOT — Har bir loyihada detallarga e'tibor berish, zamonaviy dizayn trendlarini qo'llash va foydalanuvchi uchun qulay interfeys yaratish mening asosiy ustuvor vazifamdir.]
+                            </p>
+                        </div>
+
+                        <!-- Personal Info Grid -->
+                        <div class="row g-3 personal-info-grid">
+                            <div class="col-sm-6">
+                                <div class="info-item">
+                                    <span class="info-label"><i class="fa-regular fa-user me-2"></i>Ism va familiya:</span>
+                                    <span class="info-value">AVAZOV DURBEK</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="info-item">
+                                    <span class="info-label"><i class="fa-regular fa-calendar me-2"></i>Yosh:</span>
+                                    <span class="info-value">15</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="info-item">
+                                    <span class="info-label"><i class="fa-solid fa-location-dot me-2"></i>Yashash joyi:</span>
+                                    <span class="info-value">Andijon shahri</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="info-item">
+                                    <span class="info-label"><i class="fa-solid fa-laptop-code me-2"></i>Kasb:</span>
+                                    <span class="info-value">FRONTEND DEVELOPER</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="info-item">
+                                    <span class="info-label"><i class="fa-solid fa-graduation-cap me-2"></i>Ta'lim:</span>
+                                    <span class="info-value">[TA'LIM HAQIDA]</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="info-item">
+                                    <span class="info-label"><i class="fa-solid fa-briefcase me-2"></i>Tajriba:</span>
+                                    <span class="info-value">[TAJRIBA]</span>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="info-item">
+                                    <span class="info-label"><i class="fa-regular fa-envelope me-2"></i>Email:</span>
+                                    <span class="info-value">avazovdurbek131@gmail.com</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 3. MY SKILLS SECTION ================= -->
+    <section id="skills" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Technical Stack</span>
+                <h2 class="section-title">My Skills</h2>
+                <div class="section-line mx-auto"></div>
+                <p class="section-desc mt-3">
+                    Dasturlash va veb-ishlab chiqish jarayonida foydalanadigan asosiy texnologiyalarim.
+                </p>
+            </div>
+
+            <!-- Skills Grid (Foizlarni data-percent="..." va matn ichidan oson o'zgartirish mumkin) -->
+            <div class="row g-4 mt-3" id="skillsContainer">
+                <!-- Skill 1: HTML5 -->
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+                            <span class="skill-percent-text">95%</span>
+                        </div>
+                        <h4 class="skill-name">HTML5</h4>
+                        <div class="progress custom-progress">
+                            <div class="progress-bar" role="progressbar" data-percent="95" style="width: 0%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 2: CSS3 -->
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                            <span class="skill-percent-text">90%</span>
+                        </div>
+                        <h4 class="skill-name">CSS3</h4>
+                        <div class="progress custom-progress">
+                            <div class="progress-bar" role="progressbar" data-percent="90" style="width: 0%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 3: JavaScript -->
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+                            <span class="skill-percent-text">85%</span>
+                        </div>
+                        <h4 class="skill-name">JavaScript</h4>
+                        <div class="progress custom-progress">
+                            <div class="progress-bar" role="progressbar" data-percent="85" style="width: 0%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 4: Bootstrap -->
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-brands fa-bootstrap"></i></div>
+                            <span class="skill-percent-text">92%</span>
+                        </div>
+                        <h4 class="skill-name">Bootstrap 5</h4>
+                        <div class="progress custom-progress">
+                            <div class="progress-bar" role="progressbar" data-percent="92" style="width: 0%;" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 5: jQuery -->
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                            <span class="skill-percent-text">80%</span>
+                        </div>
+                        <h4 class="skill-name">jQuery</h4>
+                        <div class="progress custom-progress">
+                            <div class="progress-bar" role="progressbar" data-percent="80" style="width: 0%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 6: Git -->
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+                            <span class="skill-percent-text">85%</span>
+                        </div>
+                        <h4 class="skill-name">Git</h4>
+                        <div class="progress custom-progress">
+                            <div class="progress-bar" role="progressbar" data-percent="85" style="width: 0%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 7: GitHub -->
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-brands fa-github"></i></div>
+                            <span class="skill-percent-text">88%</span>
+                        </div>
+                        <h4 class="skill-name">GitHub</h4>
+                        <div class="progress custom-progress">
+                            <div class="progress-bar" role="progressbar" data-percent="88" style="width: 0%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 8: Responsive Design -->
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="skill-card tilt-card">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                            <span class="skill-percent-text">95%</span>
+                        </div>
+                        <h4 class="skill-name">Responsive Design</h4>
+                        <div class="progress custom-progress">
+                            <div class="progress-bar" role="progressbar" data-percent="95" style="width: 0%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- YANGI KO'NIKMA QO'SHISH UCHUN YUQORIDAGI <div class="col-md-6 col-lg-3"> BLOKIDAN NUSXA OLING -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 4. MY SERVICES SECTION ================= -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">What I Offer</span>
+                <h2 class="section-title">My Services</h2>
+                <div class="section-line mx-auto"></div>
+            </div>
+
+            <div class="row g-4 mt-3 justify-content-center">
+                <!-- Service 1 -->
+                <div class="col-md-6 col-lg-4 reveal-up">
+                    <div class="service-card tilt-card">
+                        <div class="service-number">01</div>
+                        <div class="service-icon">
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+                        <h3 class="service-title">Web Development</h3>
+                        <p class="service-desc">
+                            Zamonaviy standartlarga javob beradigan, tezkor, xavfsiz va to‘liq funksional veb-saytlarni noldan ishlab chiqish.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-md-6 col-lg-4 reveal-up">
+                    <div class="service-card tilt-card">
+                        <div class="service-number">02</div>
+                        <div class="service-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="service-title">Frontend Development</h3>
+                        <p class="service-desc">
+                            HTML5, CSS3, JavaScript va Bootstrap yordamida interaktiv, animatsiyali va toza kodli foydalanuvchi interfeyslarini yaratish.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-md-6 col-lg-4 reveal-up">
+                    <div class="service-card tilt-card">
+                        <div class="service-number">03</div>
+                        <div class="service-icon">
+                            <i class="fa-solid fa-laptop-mobile"></i>
+                        </div>
+                        <h3 class="service-title">Responsive Website</h3>
+                        <p class="service-desc">
+                            Saytlarning mobil telefon, planshet va katta ekranli kompyuterlarda birdek mukammal va qulay ko‘rinishini ta'minlash.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="col-md-6 col-lg-4 reveal-up">
+                    <div class="service-card tilt-card">
+                        <div class="service-number">04</div>
+                        <div class="service-icon">
+                            <i class="fa-solid fa-rocket"></i>
+                        </div>
+                        <h3 class="service-title">Landing Page</h3>
+                        <p class="service-desc">
+                            Biznes, mahsulot yoki shaxsiy brend uchun mijozlar e'tiborini tortuvchi va yuqori konversiyali bir sahifali saytlar yaratish.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="col-md-6 col-lg-4 reveal-up">
+                    <div class="service-card tilt-card">
+                        <div class="service-number">05</div>
+                        <div class="service-icon">
+                            <i class="fa-solid fa-pen-nib"></i>
+                        </div>
+                        <h3 class="service-title">Website Design</h3>
+                        <p class="service-desc">
+                            Minimalistik, zamonaviy va premium ko‘rinishga ega UI/UX dizayn yechimlari hamda mavjud saytlarni qayta dizayn qilish.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 5. MY PROJECTS SECTION ================= -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Portfolio Showcase</span>
+                <h2 class="section-title">My Projects</h2>
+                <div class="section-line mx-auto"></div>
+                <p class="section-desc mt-3">
+                    Men yaratgan eng sara veb-loyihalar. Har bir loyihani jonli ko‘rinishda ko‘rish uchun "Live Demo" tugmasini bosing.
+                </p>
+            </div>
+
+            <!-- Owl Carousel Projects Slider -->
+            <div class="owl-carousel owl-theme projects-carousel mt-5 reveal-up">
+                
+                <!-- PROJECT 1: Fast Food Website -->
+                <div class="item">
+                    <div class="project-card tilt-card">
+                        <div class="project-image-box">
+                            <!-- ========================================================= -->
+                            <!-- [PROJECT 1 IMAGE] - Fast Food loyihangiz rasmini qo'ying -->
+                            <!-- ========================================================= -->
+                            <img src="" alt="Fast Food Website" class="project-img d-none">
+                            <div class="project-placeholder">
+                                <i class="fa-solid fa-burger"></i>
+                                <span class="placeholder-tag">[PROJECT 1 IMAGE]</span>
+                                <p>[BU YERGA FAST FOOD LOYIHAM RASMINI JOYLASHTIRAMAN]</p>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Responsive</span>
+                            </div>
+                            <h3 class="project-title">Fast Food Website</h3>
+                            <p class="project-desc">
+                                Zamonaviy fast-food restorani uchun yaratilgan menyu, buyurtma bo‘limlari va chiroyli animatsiyalarga ega veb-sayt.
+                            </p>
+                            <div class="project-footer">
+                                <a href="https://fastfoodn7.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-project-demo">
+                                    <span>Live Demo</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2: Real Website -->
+                <div class="item">
+                    <div class="project-card tilt-card">
+                        <div class="project-image-box">
+                            <!-- ========================================================= -->
+                            <!-- [PROJECT 2 IMAGE] - Real Sayt loyihangiz rasmini qo'ying -->
+                            <!-- ========================================================= -->
+                            <img src="" alt="Real Website" class="project-img d-none">
+                            <div class="project-placeholder">
+                                <i class="fa-solid fa-window-maximize"></i>
+                                <span class="placeholder-tag">[PROJECT 2 IMAGE]</span>
+                                <p>[BU YERGA REAL SAYT LOYIHAM RASMINI JOYLASHTIRAMAN]</p>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>Bootstrap 5</span>
+                                <span>UI/UX</span>
+                            </div>
+                            <h3 class="project-title">Real Website</h3>
+                            <p class="project-desc">
+                                Real biznes va xizmat ko‘rsatish loyihasi uchun ishlab chiqilgan ko‘p bo‘limli, zamonaviy va tezkor veb-platforma.
+                            </p>
+                            <div class="project-footer">
+                                <a href="https://realsayt.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-project-demo">
+                                    <span>Live Demo</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 3: Frontend 124 Group -->
+                <div class="item">
+                    <div class="project-card tilt-card">
+                        <div class="project-image-box">
+                            <!-- ========================================================= -->
+                            <!-- [PROJECT 3 IMAGE] - Frontend 124 loyihangiz rasmini qo'ying -->
+                            <!-- ========================================================= -->
+                            <img src="" alt="Frontend 124 Group" class="project-img d-none">
+                            <div class="project-placeholder">
+                                <i class="fa-solid fa-users-gear"></i>
+                                <span class="placeholder-tag">[PROJECT 3 IMAGE]</span>
+                                <p>[BU YERGA FRONTEND 124 LOYIHAM RASMINI JOYLASHTIRAMAN]</p>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>jQuery</span>
+                            </div>
+                            <h3 class="project-title">Frontend 124 Group</h3>
+                            <p class="project-desc">
+                                Frontend dasturchilar guruhi va jamoaviy ishlar taqdimoti uchun yaratilgan interaktiv va minimalistik veb-loyiha.
+                            </p>
+                            <div class="project-footer">
+                                <a href="https://frontend124-guruh.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-project-demo">
+                                    <span>Live Demo</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 4: Responsive Website -->
+                <div class="item">
+                    <div class="project-card tilt-card">
+                        <div class="project-image-box">
+                            <!-- ========================================================= -->
+                            <!-- [PROJECT 4 IMAGE] - Responsive loyihangiz rasmini qo'ying -->
+                            <!-- ========================================================= -->
+                            <img src="" alt="Responsive Website" class="project-img d-none">
+                            <div class="project-placeholder">
+                                <i class="fa-solid fa-mobile-screen"></i>
+                                <span class="placeholder-tag">[PROJECT 4 IMAGE]</span>
+                                <p>[BU YERGA RESPONSIVE LOYIHAM RASMINI JOYLASHTIRAMAN]</p>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-tags">
+                                <span>HTML5</span>
+                                <span>CSS3 Grid/Flex</span>
+                                <span>Responsive</span>
+                            </div>
+                            <h3 class="project-title">Responsive Website</h3>
+                            <p class="project-desc">
+                                Barcha ekran o‘lchamlariga (Mobile, Tablet, Desktop) moslashuvchan tarzda ishlab chiqilgan zamonaviy veb-sahifa.
+                            </p>
+                            <div class="project-footer">
+                                <a href="https://responsive2-qism.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-project-demo">
+                                    <span>Live Demo</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KELAJAKDA YANGI LOYIHA QO'SHISH UCHUN YUQORIDAGI <div class="item">...</div> BLOKIDAN NUSXA OLING -->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 6. MY EXPERIENCE (TIMELINE) SECTION ================= -->
+    <section id="experience" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">My Journey</span>
+                <h2 class="section-title">My Experience</h2>
+                <div class="section-line mx-auto"></div>
+            </div>
+
+            <div class="timeline-wrapper mt-5">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel tilt-card">
+                        <span class="timeline-year">[BOSHLAGAN YILIM — Masalan: 2024 - Boshlanish]</span>
+                        <h3 class="timeline-title">Dasturlashga ilk qadamlar</h3>
+                        <p class="timeline-text">
+                            [Bu yerga dasturlashni qachon va qanday boshlaganingiz, ilk o‘rgangan tushunchalaringiz haqida yozing.]
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel tilt-card">
+                        <span class="timeline-year">[O‘RGANGAN TEXNOLOGIYALARIM]</span>
+                        <h3 class="timeline-title">Frontend Texnologiyalarni O‘zlashtirish</h3>
+                        <p class="timeline-text">
+                            [HTML5, CSS3, Bootstrap 5, JavaScript, jQuery, Git va GitHub texnologiyalarini chuqur o‘rganish hamda amaliy mashqlar jarayoni.]
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel tilt-card">
+                        <span class="timeline-year">[TAJRIBALARIM]</span>
+                        <h3 class="timeline-title">Amaliy Loyihalar va Jamoaviy Ish</h3>
+                        <p class="timeline-text">
+                            [Turli xil Landing Page, Responsive veb-saytlar va real loyihalar ustida ishlash tajribangizni bu yerga kiriting.]
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel tilt-card">
+                        <span class="timeline-year">[ERISHGAN NATIJALARIM]</span>
+                        <h3 class="timeline-title">Hozirgi Natijalar va Kelajak Maqsadlar</h3>
+                        <p class="timeline-text">
+                            [Netlify va GitHub’da joylashtirilgan loyihalar, erishgan yutuqlaringiz va keyingi o‘rganmoqchi bo‘lgan texnologiyalaringiz.]
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 7. CONTACT ME SECTION ================= -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="section-line mx-auto"></div>
+                <p class="section-desc mt-3">
+                    Loyiha bo‘yicha hamkorlik yoki savollaringiz bo‘lsa, bemalol bog‘laning.
+                </p>
+            </div>
+
+            <div class="row g-4 mt-4 align-items-stretch">
+                <!-- Left Contact Info -->
+                <div class="col-lg-5 reveal-left">
+                    <div class="glass-panel p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <h3 class="contact-heading mb-3">Aloqa ma'lumotlari</h3>
+                            <p class="contact-subtext mb-4">
+                                Quyidagi aloqa vositalari yoki ijtimoiy tarmoqlar orqali menga to‘g‘ridan-to‘g‘ri murojaat qilishingiz mumkin.
+                            </p>
+
+                            <div class="contact-info-list">
+                                <!-- Phone -->
+                                <a href="tel:+998900000000" class="contact-card-item">
+                                    <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                                    <div>
+                                        <span class="c-label">Telefon</span>
+                                        <strong class="c-value">+998 90 000 00 00</strong>
+                                    </div>
+                                </a>
+
+                                <!-- Email -->
+                                <a href="mailto:admin@gmail.com" class="contact-card-item">
+                                    <div class="c-icon"><i class="fa-regular fa-envelope"></i></div>
+                                    <div>
+                                        <span class="c-label">Email</span>
+                                        <strong class="c-value">admin@gmail.com</strong>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Social Networks -->
+                        <div class="contact-socials-box mt-5">
+                            <span class="d-block mb-3 text-uppercase small tracking-wider text-muted-custom">Ijtimoiy tarmoqlarim</span>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="https://github.com/mukhammad2oo" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>GitHub</span>
+                                </a>
+                                <a href="https://instagram.com/705_pro" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <span>Instagram</span>
+                                </a>
+                                <a href="https://t.me/javohir_lvl" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                    <i class="fa-brands fa-telegram"></i>
+                                    <span>Telegram</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Contact Form -->
+                <div class="col-lg-7 reveal-right">
+                    <div class="glass-panel p-4 p-md-5 h-100">
+                        <h3 class="contact-heading mb-4">Xabar yuborish</h3>
+                        <form id="contactForm" novalidate>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="form-group-custom">
+                                        <label for="senderName" class="form-label">Ismingiz</label>
+                                        <input type="text" class="form-control custom-input" id="senderName" name="name" placeholder="Ismingizni kiriting" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group-custom">
+                                        <label for="senderEmail" class="form-label">Email manzilingiz</label>
+                                        <input type="email" class="form-control custom-input" id="senderEmail" name="email" placeholder="example@gmail.com" required>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-group-custom">
+                                        <label for="senderMessage" class="form-label">Xabaringiz</label>
+                                        <textarea class="form-control custom-input" id="senderMessage" name="message" rows="5" placeholder="Loyiha yoki savolingiz haqida batafsil yozing..." required></textarea>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary-glow w-100 py-3" id="submitBtn">
+                                        <span>Send Message</span>
+                                        <i class="fa-solid fa-paper-plane ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Form Feedback Alert -->
+                            <div id="formFeedback" class="form-feedback mt-4 d-none"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 8. FOOTER ================= -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row gy-4 align-items-center justify-content-between pb-4 border-bottom-dark">
+                <!-- Footer Logo -->
+                <div class="col-md-4 text-center text-md-start">
+                    <a class="navbar-brand" href="#home">
+                        <span class="brand-bracket">&lt;</span>[LOGO]<span class="brand-bracket">/&gt;</span>
+                    </a>
+                    <p class="footer-tagline mt-2 mb-0">[ISM FAMILIYA] — Frontend Developer</p>
+                </div>
+
+                <!-- Footer Navigation -->
+                <div class="col-md-5 text-center">
+                    <ul class="footer-nav list-inline mb-0">
+                        <li class="list-inline-item"><a href="#home">Home</a></li>
+                        <li class="list-inline-item"><a href="#about">About</a></li>
+                        <li class="list-inline-item"><a href="#skills">Skills</a></li>
+                        <li class="list-inline-item"><a href="#services">Services</a></li>
+                        <li class="list-inline-item"><a href="#projects">Projects</a></li>
+                        <li class="list-inline-item"><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Socials -->
+                <div class="col-md-3 text-center text-md-end">
+                    <div class="footer-socials d-inline-flex gap-3">
+                        <a href="https://github.com/mukhammad2oo" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://instagram.com/705_pro" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://t.me/javohir_lvl" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-4 gap-3">
+                <p class="copyright-text mb-0">
+                    &copy; <span id="currentYear"></span> [ISM FAMILIYA]. Barcha huquqlar himoyalangan.
+                </p>
+                <a href="#home" class="back-to-top-inline">
+                    <span>Back to Top</span>
+                    <i class="fa-solid fa-arrow-up ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Back to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Back to Top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- ================= SCRIPTS ================= -->
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <!-- Custom JS -->
+    <script src="./js/script.js"></script>
+</body>
+</html>
